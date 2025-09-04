@@ -1,0 +1,8 @@
+{
+	"baseUrl": "https://fusionx.my-dev.tricentis.com",
+	"workspaceId": "77d543fe-da49-4bdc-ab56-05f25ed3bfac",
+	"bearerToken": "YOUR_BEARER_TOKEN_HERE",
+	"beforeDate": "90",
+	"deleteLimit": 10,
+	"dryRun": true
+}
